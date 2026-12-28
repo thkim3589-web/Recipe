@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://github.com/thkim3589-web/Recipe/raw/main/apk/recipe.apk",
-  "notes": "· 요리 타이머가 다른 앱을 쓰는 중에도 알림으로 울려요\n· 레시피·장보기 목록을 카톡 등으로 보내기\n· 폰 뒤로가기 버튼으로 이전 화면 이동"
+  "notes": "· 앱 아이콘을 새로 바꿨어요"
 }
